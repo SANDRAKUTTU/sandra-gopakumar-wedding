@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sandra and Gopa Kumar//Wedding//EN
+BEGIN:VEVENT
+UID:sandra-gopa-20270131@wedding
+DTSTAMP:20261206T000000Z
+DTSTART:20270131T043000Z
+DTEND:20270131T051500Z
+SUMMARY:Sandra and Gopa Kumar Wedding
+LOCATION:Darshana Event Space\, Kannanur\, Kuzhalmannam East\, Palakkad
+END:VEVENT
+END:VCALENDAR
